@@ -1,0 +1,7 @@
+qa/
+skydev-top10.json*
+node_modules/
+SKYDEV*.zip
+_site/
+.env
+.env.*
